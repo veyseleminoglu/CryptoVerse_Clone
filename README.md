@@ -24,7 +24,3 @@ CryptoVerse Clone is a **modern cryptocurrency landing page** built with HTML, C
 - **Bootstrap 5.3.8**  
 - **Font Awesome 7.0.1**  
 - **Google Fonts (Poppins)**  
-
-## 📁 Project Structure  
-
-
